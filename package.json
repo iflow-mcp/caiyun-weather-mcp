@@ -1,5 +1,5 @@
 {
-  "name": "caiyun-weather-mcp",
+  "name": "@iflow-mcp/caiyun-weather-mcp",
   "version": "1.0.0",
   "description": "Caiyun Weather MCP Server",
   "main": "dist/index.js",
@@ -24,7 +24,7 @@
     "axios": "^1.8.4"
   },
   "peerDependencies": {
-    "@modelcontextprotocol/sdk": "*"
+    "@modelcontextprotocol/sdk": "^1.20.2"
   },
   "devDependencies": {
     "@types/node": "^20.17.28",
